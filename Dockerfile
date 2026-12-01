@@ -1,4 +1,4 @@
-FROM docker.io/cs3org/wopiserver:v10.3.2@sha256:2a1e11393efe4c9b4fcf9a0c2e629e7eb667c1c386ce0141d555438c18fa068b
+FROM docker.io/cs3org/wopiserver:v11.7.0@sha256:937c31b7cd322701139daaf358ceb120be8f932f00441974e70fe28f5749ec2a
 
 LABEL maintainer="ownCloud GmbH"
 LABEL org.opencontainers.image.authors="ownCloud GmbH"
